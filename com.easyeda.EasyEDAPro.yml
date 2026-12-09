@@ -18,11 +18,11 @@ modules:
   - name: easyeda-pro
     buildsystem: simple
     build-commands:
-      - install -D -m 755 -t /app/bin/ easyeda-pro.sh
-      - install -D -m 755 -t /app/bin/ apply_extra
-      - install -D -m 644 -t /app/share/icons/hicolor/512x512/apps/ com.easyeda.EasyEDAPro.png
-      - install -D -m 644 -t /app/share/applications/ com.easyeda.EasyEDAPro.desktop
-      - install -D -m 644 -t /app/share/metainfo/ com.easyeda.EasyEDAPro.metainfo.xml
+      - install -Dm755 easyeda-pro.sh -t /app/bin/
+      - install -Dm755 apply_extra -t /app/bin/
+      - install -Dm644 ${FLATPAK_ID}.png -t /app/share/icons/hicolor/512x512/apps/
+      - install -Dm644 ${FLATPAK_ID}.desktop -t /app/share/applications/
+      - install -Dm644 ${FLATPAK_ID}.metainfo.xml -t /app/share/metainfo/
     sources:
       - type: script
         commands:
@@ -49,9 +49,9 @@ modules:
       - type: extra-data
         filename: easyeda-pro.zip
         only-arches: [x86_64]
-        url: https://image.easyeda.com/files/easyeda-pro-linux-x64-4.1.126.zip
-        sha256: f82ac649874d6f57f883d9489d867aae6f993e95b2edee4b10e934fde1391387
-        size: 309143462
+        url: https://image.easyeda.com/files/easyeda-pro-linux-x64-4.1.128.zip
+        sha256: e68c5cc4b3150a792c530749706e01fc79e5de609a4e82fe6611bfef06808635
+        size: 309480717
         x-checker-data:
           type: html
           url: https://easyeda.com/page/download
