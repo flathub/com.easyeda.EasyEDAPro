@@ -13,6 +13,7 @@ finish-args:
   - --socket=x11
   - --device=dri
   - --filesystem=xdg-documents
+  - --persist=.config/EasyEDA-Pro
 
 modules:
   - name: easyeda-pro
