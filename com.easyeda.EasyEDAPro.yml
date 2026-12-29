@@ -49,9 +49,9 @@ modules:
       - type: extra-data
         filename: easyeda-pro.zip
         only-arches: [x86_64]
-        url: https://image.easyeda.com/files/easyeda-pro-linux-x64-4.1.140.zip
-        sha256: 16337af2a30a3f792641b4712e0fb1114b07cc42f593c5b36ec2251ea94f90f3
-        size: 316565137
+        url: https://image.easyeda.com/files/easyeda-pro-linux-x64-4.1.148.zip
+        sha256: a03f68aac6994e27a8e94c8f220aebc28d3ef2aa03fc233773e841268358f043
+        size: 320057640
         x-checker-data:
           type: html
           url: https://easyeda.com/page/download
