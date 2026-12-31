@@ -58,3 +58,15 @@ modules:
           url: https://easyeda.com/page/download
           version-pattern: easyeda-pro-linux-x64-([0-9.]+).zip
           url-template: https://image.easyeda.com/files/easyeda-pro-linux-x64-${version}.zip
+
+      - type: extra-data
+        filename: easyeda-pro.zip
+        only-arches: [aarch64]
+        url: https://image.easyeda.com/files/easyeda-pro-linux-arm64-4.1.148.zip
+        sha256: d4e852d96bb96e97470c567f20ad84ef146dc14c585b3500f6534b5406de466c
+        size: 320313400
+        x-checker-data:
+          type: html
+          url: https://easyeda.com/page/download
+          version-pattern: easyeda-pro-linux-arm64-([0-9.]+).zip
+          url-template: https://image.easyeda.com/files/easyeda-pro-linux-arm64-${version}.zip
